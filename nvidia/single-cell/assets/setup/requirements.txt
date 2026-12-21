@@ -37,6 +37,6 @@ tzdata==2025.2
 umap-learn==0.5.9.post2
 wget==3.2
 deprecated==1.2.18
-numcodecs==0.15.1
+numcodecs==0.15.2
 wrapt==1.17.2
 zarr==3.1.5

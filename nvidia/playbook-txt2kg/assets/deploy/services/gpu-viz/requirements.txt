@@ -9,7 +9,7 @@ networkx>=3.0  # For efficient graph generation algorithms
 scikit-learn>=1.9.1  # For additional ML features
 requests>=2.34.2
 sentence-transformers==6.1.0
-transformers==5.19.0
+transformers==5.25.0
 Pillow==12.3.0
 urllib3==2.8.0
 aiofiles>=23.0.0

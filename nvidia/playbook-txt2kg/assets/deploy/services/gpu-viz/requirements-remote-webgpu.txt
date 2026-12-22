@@ -18,7 +18,7 @@ networkx>=3.0
 scikit-learn>=1.9.1
 requests>=2.34.2
 sentence-transformers==6.1.0
-transformers==5.19.0
+transformers==5.25.0
 urllib3==2.8.0
 
 # WebRTC streaming and visualization dependencies
